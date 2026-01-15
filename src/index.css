@@ -14,3 +14,45 @@ img {
 }
 
 /* Add your CSS below */
+body {
+  background-color: rgb(245, 158, 70);
+  color: rgb(39, 11, 11);
+  font-family: Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+}
+
+img {
+  width: 100%;
+}
+
+figure {
+  max-width: 300px;
+}
+
+h1,
+h2 {
+  color: rgb(39, 11, 11);
+}
+
+a {
+  background-color: rgb(236, 193, 151);
+  color: black;
+  text-decoration: none;
+}
+
+a:hover {
+  background-color: rgba(238, 239, 240, 0.508);
+  color: rgb(255, 166, 0);
+
+}
+
+section {
+  background-color: rgb(236, 193, 151);
+  text-align: left;
+}
+
+.box1 {}
+
+id {}
