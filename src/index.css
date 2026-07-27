@@ -20,39 +20,95 @@ body {
   font-family: Helvetica, Arial, sans-serif;
   line-height: 1.5;
   text-align: center;
-  text-decoration: none;
-}
-
-img {
-  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
 }
 
 figure {
   max-width: 300px;
+  margin: 0 auto 1.5rem auto;
+}
+
+
+figure img {
+  border: 3px solid rgb(39, 11, 11);
+  border-radius: 8px;
+}
+
+
+#recipe-caption {
+  font-style: italic;
 }
 
 h1,
 h2 {
   color: rgb(39, 11, 11);
+  font-size: 1.8rem;
+
+}
+
+h2 {
+  border-bottom: 2px solid rgb(39, 11, 11);
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+header,
+main,
+footer,
+section {
+  margin-bottom: 1.5rem;
+}
+
+nav a {
+  margin-right: 1rem;
 }
 
 a {
   background-color: rgb(236, 193, 151);
   color: black;
   text-decoration: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  display: inline-block;
 }
 
 a:hover {
   background-color: rgba(238, 239, 240, 0.508);
   color: rgb(255, 166, 0);
-
 }
 
 section {
   background-color: rgb(236, 193, 151);
   text-align: left;
+  padding: 1.5rem;
+  border-radius: 8px;
 }
 
-.box1 {}
+.description {
+  border-left: 4px solid rgb(39, 11, 11);
+  padding-left: 1rem;
+  text-align: left;
+  margin: 0 auto 1.5rem auto;
+  max-width: 500px;
+}
 
-id {}
+.ingredient-item,
+.instruction-item {
+  padding: 0.5rem 0.75rem;
+  margin-bottom: 0.5rem;
+  border-radius: 6px;
+}
+
+.ingredient-item {
+  background-color: rgb(245, 220, 190);
+}
+
+.instruction-item {
+  background-color: rgb(250, 235, 215);
+}
+
+footer {
+  border-top: 2px solid rgb(39, 11, 11);
+  padding-top: 1rem;
+}
